@@ -10,3 +10,41 @@ wdenoise_object wdenoise_init(length,J,wname);
 // wname - Name of the wavelet used
 
 ```
+
+### WDenoise Execution
+
+```
+wdenoise(obj, input,output)
+
+
+// obj - wdenoise object
+// input - Noisy input of length obj->N
+// output - Denoised output of length obj-> N
+
+```
+
+### wdenoise Object Parameters
+
+```
+        int N; //signal length
+	int J; // Levels of Wavelet decomposition
+        double qval; // FDR shrink q value
+	char wname[10]; //Wavelet name
+	char wmethod[10]; //Wavelet decomposition method - dwt or swt
+	char cmethod[10]; //Cnvolution Method - direct or fft . Available only for modwt.
+	// SWT and DWT only use direct method.
+	char ext[10]; // Signal Extension - sym or per
+	char thresh[20]; // thresholding - soft or hard
+	char level[10]; // Noise Estimation level - first or all
+	char dmethod[20]; //Denoising Method
+	// EBayes Parameters
+	char prior[20];// laplace or cauchy
+	char ebthresh[20];// One of median, mean, hard or soft. Default "median" calculates postmedian threshold
+	int uthresh; // 1 - adjust threshold for standard deviation , 0 - keep weight between [0,1] . Default 1
+	double scalefac;// scale factor. Used only if Laplace prior is used. Default value is 0.5
+	// Set double *a in ebayesthresh function to NULL if you want it to be estimated.
+	int bayesfac; // bayes factor threshold is calculated instead of posterior median function if bayesfac is 1
+	int isotone;// use weighted least squares monotone regression to calculate EBayes weights if isotone is 1. Default 0
+	int stabadjustment;// Set to 1 . To-Do list : A more flexible implementation that allows more values of std dev
+
+```
