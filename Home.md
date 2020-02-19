@@ -1,6 +1,6 @@
 # Wavelet Denoising using Bayesian Thresholding and other methods
 
-** Thresholding Methods Implemented **
+### Thresholding Methods Implemented
 
 ***EbayesThresh*** 1D/2D Bayesian Thresholding Method.
 
