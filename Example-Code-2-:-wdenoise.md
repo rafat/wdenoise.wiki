@@ -8,7 +8,6 @@
 #include "test2d.h"
 
 void wdenoisetest() {
-	// gcc -Wall -I../header -L../Bin denoisetest.c -o denoise -lwauxlib -lwavelib -lm
 	double *sig,*inp,*oup;
 	int i,N,J;
 	FILE *ifp;
