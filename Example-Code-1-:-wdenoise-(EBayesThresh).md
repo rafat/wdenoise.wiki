@@ -1,4 +1,4 @@
-## wdenoise Example Code 1 (EBayesThresh)
+## Example Code 1 : wdenoise (EBayesThresh)
 
 | **[Latest Version Of Code Here](https://github.com/rafat/wdenoise/blob/master/examples/ebayesdenoiseexample.c)** |
 |:--------------------------------------------------------------------------------------------------|
