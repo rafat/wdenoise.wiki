@@ -1,5 +1,11 @@
 # Wavelet Denoising using Bayesian Thresholding and other methods
 
+|**[wdenoise object](https://github.com/rafat/wdenoise/wiki/wdenoise)**| WDenoise Object, Parameters and Functions|
+|:--------------------------------------------------------|:-------------------------------------|
+|**[Wdenoise 1D Example using EBayesThresh](https://github.com/rafat/wdenoise/wiki/Example-Code-1-:-wdenoise-(EBayesThresh))**| Example Code 1 : wdenoise (EBayesThresh)|
+|**[Wdenoise 1D Example using fdrshrink](https://github.com/rafat/wdenoise/wiki/Example-Code-2-:-wdenoise)**| Example Code 2 : wdenoise|
+|**[Image Denoising](https://github.com/rafat/wdenoise/wiki/Example-Code-3-:-Image-Denoising)**| Example Codde 3 : Image Denoising using EBayesThresh and Visushrink|
+
 ### Thresholding Methods Implemented
 
 ***EbayesThresh*** 1D/2D Bayesian Thresholding Method.
@@ -19,12 +25,6 @@
 ***Neighblockshrink***
 
 ***Blockthreshshrink***
-
-
-|**[wdenoise object](https://github.com/rafat/wdenoise/wiki/wdenoise)**| WDenoise Object, Parameters and Functions|
-|**[Wdenoise 1D Example using EBayesThresh](https://github.com/rafat/wdenoise/wiki/Example-Code-1-:-wdenoise-(EBayesThresh))**| Example Code 1 : wdenoise (EBayesThresh)|
-|**[Wdenoise 1D Example using fdrshrink](https://github.com/rafat/wdenoise/wiki/Example-Code-2-:-wdenoise)**| Example Code 2 : wdenoise|
-|**[Image Denoising](https://github.com/rafat/wdenoise/wiki/Example-Code-3-:-Image-Denoising)**| Example Codde 3 : Image Denoising using EBayesThresh and Visushrink|
 
 
 # References
