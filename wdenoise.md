@@ -48,3 +48,37 @@ wdenoise(obj, input,output)
 	int stabadjustment;// Set to 1 . To-Do list : A more flexible implementation that allows more values of std dev
 
 ```
+
+### wdenoise Functions
+
+```
+    setWDenoiseMethod(wdenoise_object obj, const char *dmethod);// Set Thresholding method. One of 
+    //"sureshrink", "visushrink", "minimaxshrink", "modwtshrink", "fdrshrink", "neighcoeffshrink", "neighblockshrink", 
+    //"blockthreshshrink", "ebayesshrink"
+
+    setWDenoiseWTMethod(wdenoise_object obj, const char *wmethod);// wmethod is either "dwt" (decimated) or "swt" 
+    //(undecimated)
+
+    setWDenoiseWTExtension(wdenoise_object obj, const char *extension);// "per" or "sym" extensions. Default "sym"
+
+    setWDenoiseParameters(wdenoise_object obj, const char *thresh,const char *level);
+    // thresh -> Thresholding Method - "soft" or "hard"
+    // level -> Set Noise estimation at the "first" level or at "all" levels
+
+    setWDenoiseEbayesParameters(wdenoise_object obj, const char *prior,const char *ebthresh,int *bayesfac, int 
+    *isotone,int *universalthresh);
+    // EBayesThresholding Parameters
+    // prior -> Only two priors are acceptable - "laplace" or "cauchy". Default laplace
+    // ebthresh -> Only four thresholds are acceptable - "median", "mean", "hard" or "soft". Default "median"
+    // Default values for bayesfac, isotone and uthresh are set at 0,0 and 1 . You shouldn't change them unless you know 
+    // exactly what you are doing. 
+    // For example if you want to change prior to cauchy with soft thresholding, do it by calling
+    // setWDenoiseEbayesParameters("cauchy","soft",NULL,NULL,NULL);
+
+    setWDenoiseEbayesScale(wdenoise_object obj, double *scalefac);
+
+    setWDenoiseQval(wdenoise_object obj,double qval);// qval for fdrshrink
+
+    wdenoise_free(wdenoise_object object);
+
+```
