@@ -3,6 +3,7 @@
 | **[Latest Version Of Code Here](https://github.com/rafat/wdenoise/blob/master/examples/imdenoiseexample.c)** |
 |:--------------------------------------------------------------------------------------------------|
 
+***Note : Denoised images are written in the examples folder***
 ```
 #include "test2d.h"
 
