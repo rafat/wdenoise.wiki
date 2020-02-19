@@ -1,4 +1,4 @@
-## wdenoise Example Code 2
+## Example Code 2 : wdenoise
 
 | **[Latest Version Of Code Here](https://github.com/rafat/wdenoise/blob/master/examples/wdenoiseexample.c)** |
 |:--------------------------------------------------------------------------------------------------|
